@@ -15,7 +15,8 @@ public class Student {
     }
 
     public String grade() {
-        if (marks >= 91) {
+
+        if (marks >= 85) {
             return "A";
         }
         else if (marks >= 80) {
